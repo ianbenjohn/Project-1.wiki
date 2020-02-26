@@ -34,4 +34,4 @@
 
 **When** I click a button to shop for all ingredients
 
-**Then** I am presented with options to receive a shopping list or add items directly to a Wal-mart cart
+**Then** I am presented with options to receive a shopping list with all ingredients

@@ -1,11 +1,21 @@
 **Given** I am a user who wants to find recipes
+
 **When** I enter the name of a dish and click search button
+
 **Then** I am presented with a recipe 
 
+***
+
 **Given** I am a user who wants to prepare a recipe
+
 **When** I view a recipe
+
 **Then** I also view ingredients for that recipe
 
+***
+
 **Given** I am near a Wal-mart
+
 **When** I view ingredients for a recipe
+
 **Then** I am presented with links and prices for those ingredients at a nearby Wal-mart

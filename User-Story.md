@@ -14,8 +14,16 @@
 
 ***
 
-**Given** I am near a Wal-mart
+**Given** I am a user who is near a Wal-mart
 
 **When** I view ingredients for a recipe
 
 **Then** I am presented with links and prices for those ingredients at a nearby Wal-mart
+
+***
+
+**Given** I am a user who is interested in nutrition
+
+**When** I view ingredients for a recipe
+
+**Then** I am presented with caloric and other nutritional information both singly for ingredients and in total for a recipe

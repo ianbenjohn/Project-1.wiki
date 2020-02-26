@@ -14,24 +14,8 @@
 
 ***
 
-**Given** I am a user who wants to shop for ingredients
+**Given** I am a user who wants information about nutrition
 
 **When** I view ingredients for a recipe
 
-**Then** I am presented with links and prices for those ingredients at a nearby Wal-mart
-
-***
-
-**Given** I am a user who is interested in nutrition
-
-**When** I view ingredients for a recipe
-
-**Then** I am presented with caloric and other nutritional information both singly for ingredients and in total for a recipe
-
-***
-
-**Given** I am a user who is interested in purchasing ingredients for a recipe
-
-**When** I click a button to shop for all ingredients
-
-**Then** I am presented with options to receive a shopping list with all ingredients
+**Then** I am presented with nutrition facts for these ingredients

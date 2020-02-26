@@ -1,8 +1,8 @@
 **Given** I am a user who wants to find recipes
 
-**When** I enter the name of a dish and click search button
+**When** I enter the name of a dish and click the search button
 
-**Then** I am presented with a recipe 
+**Then** I am presented with a recipe for that dish
 
 ***
 

@@ -14,7 +14,7 @@
 
 ***
 
-**Given** I am a user who is near a Wal-mart
+**Given** I am a user who wants to shop for ingredients
 
 **When** I view ingredients for a recipe
 

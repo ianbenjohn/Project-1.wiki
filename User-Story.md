@@ -2,7 +2,7 @@
 
 **When** I enter the name of a dish and click the search button
 
-**Then** I am presented with a recipe for that dish
+**Then** I am presented with a list of recipes
 
 ***
 

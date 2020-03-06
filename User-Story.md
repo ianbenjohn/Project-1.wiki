@@ -19,3 +19,11 @@
 **When** I view ingredients for a recipe
 
 **Then** I am presented with nutrition facts for these ingredients
+
+***
+
+**Given** I am a user who views a list of recipes
+
+**When** I click on one recipe
+
+**Then** I am presented with the selected recipe
